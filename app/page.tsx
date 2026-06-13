@@ -12,8 +12,8 @@ export default function Home() {
       <SiteHeader />
       <RetailDetailsSection />
       <VisitorsSection />
-      <DurationSection />
       <StayHeatmapSection />
+      <DurationSection />
       <PathHeatmapSection />
       <DemographicsSection />
     </main>

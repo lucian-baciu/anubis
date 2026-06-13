@@ -6,20 +6,20 @@ import { SectionTitle } from "@/components/landing/section-title";
 const routeLegend = [
   {
     color: "#f06f55",
-    label: "Traseu principal",
-    value: "46%",
+    label: "Traseu 1",
+    value: "22%",
     note: "intrare - zona centrala - casa"
   },
   {
     color: "#0f8b7f",
-    label: "Traseu rapid",
-    value: "31%",
+    label: "Traseu 2",
+    value: "8%",
     note: "intrare - ridicare - iesire"
   },
   {
     color: "#f2b84b",
-    label: "Traseu explorare",
-    value: "23%",
+    label: "Traseu 3",
+    value: "6%",
     note: "intrare - vitrine - rafturi laterale"
   }
 ];
@@ -27,7 +27,7 @@ const routeLegend = [
 export function PathHeatmapSection() {
   return (
     <section className={`${sectionClass} border-t border-border/70`}>
-      <SectionTitle title="5. Trasee clienti" />
+      <SectionTitle title="5. Trasee comune" />
       <div className="relative min-h-[320px] overflow-hidden rounded-lg border border-border bg-white shadow-soft sm:min-h-[520px]">
         <Image
           src="/paths.png"

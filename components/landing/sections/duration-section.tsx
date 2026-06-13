@@ -21,7 +21,7 @@ export function DurationSection() {
     <section className={`${sectionClass} border-t border-border/70 lg:grid-cols-[0.85fr_1.15fr] lg:items-center`}>
       <div>
         <SectionTitle
-          title="3. Durata vizitelor"
+          title="4. Durata vizitelor"
         />
         <div className="mt-8 grid grid-cols-2 gap-4">
           <Metric label="Durata medie" value="14m 36s" note="+2m fata de luna trecuta" />
